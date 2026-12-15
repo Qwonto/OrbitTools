@@ -1,0 +1,222 @@
+{
+  "csv-contract": {
+    "file": "OrbitCsvContract-0.1.0-Setup.exe",
+    "size": 1829376,
+    "sha256": "411f86221faea4b1aab22d6b51773870229e4ed66294e18e581c780bd791f31b",
+    "assets": {
+      "csv-contract.exe": {
+        "offset": 1246035,
+        "size": 313344,
+        "sha256": "57f1a246034f8dadd34b4a48d3e99ffce7a847586b328307c62a1ba1bea52e0c"
+      },
+      "START.txt": {
+        "offset": 1559452,
+        "size": 7196,
+        "sha256": "cde427af1ae23630a56c3e7638321864c3090aa1085390010949b201261adba0"
+      },
+      "THIRD_PARTY.txt": {
+        "offset": 1566727,
+        "size": 15340,
+        "sha256": "56d8ad135dd4591d8ea8d4d52f0aeb42c07276c6cee24409cc9b4964cb3fc677"
+      }
+    }
+  },
+  "photo-sequence": {
+    "file": "OrbitPhotoSequence-0.1.0-Setup.exe",
+    "size": 1820160,
+    "sha256": "914d193307a8a83616cb0a208ac99947ade091f3071903166611b4fadfba434b",
+    "assets": {
+      "photo-sequence.exe": {
+        "offset": 1246024,
+        "size": 304128,
+        "sha256": "eaeff391b012c6b09d74dcd1b74182250e1779d0d3cd2f1caf115742ef368ed4"
+      },
+      "START.txt": {
+        "offset": 1550225,
+        "size": 6885,
+        "sha256": "d345355b3f47480b343546c61af985ecdb1bbdd3e8349255c35f19fdcee5ff62"
+      },
+      "THIRD_PARTY.txt": {
+        "offset": 1557189,
+        "size": 15340,
+        "sha256": "56d8ad135dd4591d8ea8d4d52f0aeb42c07276c6cee24409cc9b4964cb3fc677"
+      }
+    }
+  },
+  "font-pair-check": {
+    "file": "OrbitFontPairCheck-0.1.0-Setup.exe",
+    "size": 2499072,
+    "sha256": "f10279151e24ad4316d3b6d0c23fd7316aa4ec2992ab56281c202683655e6570",
+    "assets": {
+      "font-pair-check.exe": {
+        "offset": 1246023,
+        "size": 982528,
+        "sha256": "d66ac6843f00754007fd4bb8e39f7878b168dd6db3d7d3050914ab937b6f1cdd"
+      },
+      "START.txt": {
+        "offset": 2228624,
+        "size": 6528,
+        "sha256": "b04c91cb31413a98dab6e9c2ba3f5b74e749606b9298263606a26e7c2bc779c3"
+      },
+      "THIRD_PARTY.txt": {
+        "offset": 2235231,
+        "size": 16442,
+        "sha256": "8fd1b122892df34760b9082c6392f4a55e997b1804c45d9a1a7ebba40f58ac5a"
+      }
+    }
+  },
+  "archive-plan": {
+    "file": "OrbitArchivePlan-0.1.0-Setup.exe",
+    "size": 2427392,
+    "sha256": "7fff84695cbe9cc8f1e2fc82bd0a8a825ec0cbb4b9fd15096163685844e01b03",
+    "assets": {
+      "archive-plan.exe": {
+        "offset": 1246032,
+        "size": 911360,
+        "sha256": "0b9440fc4ade1d4ce2a61ef7324935313e7228b7099c2fd72b48982b0888f7e3"
+      },
+      "START.txt": {
+        "offset": 2157465,
+        "size": 7077,
+        "sha256": "d0343a2f167d4eb9054147703c5829d2ef998b3d793acdcb2d4996b588fadfec"
+      },
+      "THIRD_PARTY.txt": {
+        "offset": 2164621,
+        "size": 15340,
+        "sha256": "56d8ad135dd4591d8ea8d4d52f0aeb42c07276c6cee24409cc9b4964cb3fc677"
+      }
+    }
+  },
+  "tz-overlap": {
+    "file": "OrbitTzOverlap-0.1.0-Setup.exe",
+    "size": 1810432,
+    "sha256": "42bba450ee174f0944520e19ec823a55ed5e446bdd3cfce3c7993d00c21b2f2c",
+    "assets": {
+      "tz-overlap.exe": {
+        "offset": 1246021,
+        "size": 294912,
+        "sha256": "d71354128d26d3d9b2fd597cb5d95f757871482602cb0bf934afb1447245ce9b"
+      },
+      "START.txt": {
+        "offset": 1541006,
+        "size": 6396,
+        "sha256": "ad07a4e086129f2155a0f6cc2f4a873a5600eae4b48e7676de4c23ca855a358c"
+      },
+      "THIRD_PARTY.txt": {
+        "offset": 1547481,
+        "size": 15340,
+        "sha256": "56d8ad135dd4591d8ea8d4d52f0aeb42c07276c6cee24409cc9b4964cb3fc677"
+      }
+    }
+  },
+  "receipt-split": {
+    "file": "OrbitReceiptSplit-0.1.0-Setup.exe",
+    "size": 1836032,
+    "sha256": "ffc993e1eb1897a038a62fbddb6fc5e72d819bb1fe391a19401ee8e237eb54de",
+    "assets": {
+      "receipt-split.exe": {
+        "offset": 1246034,
+        "size": 319488,
+        "sha256": "5e2afe84deb3e3ce3f3d7f77ef90329fa8eaf54eca17046b7cae4b31f37ae344"
+      },
+      "START.txt": {
+        "offset": 1565595,
+        "size": 7470,
+        "sha256": "b5448956c2114ca400fca9147dc658599ef20cbd7f4897f4123ae3f912bd4e5a"
+      },
+      "THIRD_PARTY.txt": {
+        "offset": 1573144,
+        "size": 15340,
+        "sha256": "56d8ad135dd4591d8ea8d4d52f0aeb42c07276c6cee24409cc9b4964cb3fc677"
+      }
+    }
+  },
+  "print-grid": {
+    "file": "OrbitPrintGrid-0.1.0-Setup.exe",
+    "size": 1874944,
+    "sha256": "9f5c9bb22158668eb4b3cc6f9f6f6bd98efd260af36edab19b0247406f123191",
+    "assets": {
+      "print-grid.exe": {
+        "offset": 1246020,
+        "size": 360448,
+        "sha256": "e41f07727708cc56d9540d2af93afda584c458859073a1b77451505cecd2b87b"
+      },
+      "START.txt": {
+        "offset": 1606541,
+        "size": 5643,
+        "sha256": "6c6ef5df42c34bde38e473bd14e41bfef75fdbf8051fbfa71573d25dcfcd2f18"
+      },
+      "THIRD_PARTY.txt": {
+        "offset": 1612263,
+        "size": 15340,
+        "sha256": "56d8ad135dd4591d8ea8d4d52f0aeb42c07276c6cee24409cc9b4964cb3fc677"
+      }
+    }
+  },
+  "paste-table": {
+    "file": "OrbitPasteTable-0.1.0-Setup.exe",
+    "size": 1848320,
+    "sha256": "5f8e3abd24164b1798999f7034985d700ec375c774e835d4f1d783e4522900f5",
+    "assets": {
+      "paste-table.exe": {
+        "offset": 1246014,
+        "size": 333312,
+        "sha256": "39216aaca8bd675eb9963b46595e14d096329ec81d12d256348c5bf98246ab0e"
+      },
+      "START.txt": {
+        "offset": 1579399,
+        "size": 6051,
+        "sha256": "f8ff0b4d365b5f956968ffa3796a0eb68d2f253c5dcd1ea80bdb603270ae801d"
+      },
+      "THIRD_PARTY.txt": {
+        "offset": 1585529,
+        "size": 15340,
+        "sha256": "56d8ad135dd4591d8ea8d4d52f0aeb42c07276c6cee24409cc9b4964cb3fc677"
+      }
+    }
+  },
+  "subtitle-shift": {
+    "file": "OrbitSubtitleShift-0.1.0-Setup.exe",
+    "size": 2411520,
+    "sha256": "b1ae54042361598ea6a74328289a5e0c880c1cc280afc87865060aeadebb4ac4",
+    "assets": {
+      "subtitle-shift.exe": {
+        "offset": 1246033,
+        "size": 896512,
+        "sha256": "32dc33d6761e1023d506bdee6726bb9ba4edceb8608ff7d349f64df2d237c7c6"
+      },
+      "START.txt": {
+        "offset": 2142618,
+        "size": 5968,
+        "sha256": "8cffc3e7106d934376a7ca5650f7bd8235b6d364cfcd2b9c75b903b48b7c71ed"
+      },
+      "THIRD_PARTY.txt": {
+        "offset": 2148665,
+        "size": 15340,
+        "sha256": "56d8ad135dd4591d8ea8d4d52f0aeb42c07276c6cee24409cc9b4964cb3fc677"
+      }
+    }
+  },
+  "markdown-assets": {
+    "file": "OrbitMarkdownAssets-0.1.0-Setup.exe",
+    "size": 2440704,
+    "sha256": "58ad998fa699d65e224685c7a1bdbb549b59db8dbadf712bc8b9773921e595a8",
+    "assets": {
+      "markdown-assets.exe": {
+        "offset": 1246034,
+        "size": 924160,
+        "sha256": "bb17a3276e6f5b8153fa841351e99d36921b49528703119bc0b304235848898b"
+      },
+      "START.txt": {
+        "offset": 2170267,
+        "size": 7650,
+        "sha256": "6f0903a6a28a0ad2a06f67c30bd3499e4e928f65a6e11d4f4fdffd1045771fcd"
+      },
+      "THIRD_PARTY.txt": {
+        "offset": 2177996,
+        "size": 15340,
+        "sha256": "56d8ad135dd4591d8ea8d4d52f0aeb42c07276c6cee24409cc9b4964cb3fc677"
+      }
+    }
+  }
+}

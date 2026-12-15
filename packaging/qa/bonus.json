@@ -1,0 +1,68 @@
+{
+  "chapter-clock": {
+    "file": "OrbitChapterClock-0.1.0-Setup.exe",
+    "size": 1789440,
+    "sha256": "a1807d950cc09dc9bea81dab72ff7703a9d0fe7aebe1397dd1b70c7827e56aec",
+    "assets": {
+      "chapter-clock.exe": {
+        "offset": 1246022,
+        "size": 274944,
+        "sha256": "f7041f0924fbbc4658697ae7305e060bc04fb65d89f0e8b4e0c04d472564dab4"
+      },
+      "START.txt": {
+        "offset": 1521039,
+        "size": 5773,
+        "sha256": "fd0df031e4bc3ea87c12139891b64853fb91c7724b1885a8dc4d98232df186a3"
+      },
+      "THIRD_PARTY.txt": {
+        "offset": 1526891,
+        "size": 15340,
+        "sha256": "56d8ad135dd4591d8ea8d4d52f0aeb42c07276c6cee24409cc9b4964cb3fc677"
+      }
+    }
+  },
+  "cut-list": {
+    "file": "OrbitCutList-0.1.0-Setup.exe",
+    "size": 1798144,
+    "sha256": "7ca7b9647ac748356b9af6f979e2d4e2ce80e21f7d9ee5ede5d048978a0bfc5e",
+    "assets": {
+      "cut-list.exe": {
+        "offset": 1246018,
+        "size": 282624,
+        "sha256": "1de78f05d9a7a7a9d08371ad26434a64bcc1cda5be64deea3118e0fba690f256"
+      },
+      "START.txt": {
+        "offset": 1528715,
+        "size": 6543,
+        "sha256": "f21df05f6e0dfed487d6db5b7957db8c0d693fecac0eeca6b6aead55af7a8118"
+      },
+      "THIRD_PARTY.txt": {
+        "offset": 1535337,
+        "size": 15340,
+        "sha256": "56d8ad135dd4591d8ea8d4d52f0aeb42c07276c6cee24409cc9b4964cb3fc677"
+      }
+    }
+  },
+  "manifest-diff": {
+    "file": "OrbitManifestDiff-0.1.0-Setup.exe",
+    "size": 1809920,
+    "sha256": "41689f26e006ad188d79b24752f88698e824dfbe79c4bd6a7aa94b12ec274902",
+    "assets": {
+      "manifest-diff.exe": {
+        "offset": 1246016,
+        "size": 294400,
+        "sha256": "ac0c37beff0336b76ad1b5b325d8118e4d4a9035dc09629491e5197052e34655"
+      },
+      "START.txt": {
+        "offset": 1540489,
+        "size": 6618,
+        "sha256": "b8063f4f826f9ee803741ea95a5032943faad6392d4a792f7814c8145807dde9"
+      },
+      "THIRD_PARTY.txt": {
+        "offset": 1547186,
+        "size": 15340,
+        "sha256": "56d8ad135dd4591d8ea8d4d52f0aeb42c07276c6cee24409cc9b4964cb3fc677"
+      }
+    }
+  }
+}

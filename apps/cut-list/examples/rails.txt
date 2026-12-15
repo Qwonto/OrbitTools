@@ -1,0 +1,4 @@
+# pieces in millimetres: length x quantity
+1200x2
+900x2
+280x2
