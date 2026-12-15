@@ -1,0 +1,5 @@
+# price and people sharing that line
+25.50 Alex:2 Bea
+11.90 Bea
+7.50 Cam
+9.99 Alex Bea Cam

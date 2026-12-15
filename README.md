@@ -1,2 +1,41 @@
-# OrbitTools
-Standalone offline Rust utilities for Windows: file checks, data, publishing, and everyday calculations.
+# Orbit Tools
+
+**Маленькие офлайн-утилиты на Rust для конкретных задач.** Не подключаются к сервисам и не отправляют файлы.
+
+![Два реальных примера работы Orbit Tools](docs/preview.png)
+
+Ниже — десять независимых проектов. Исходники и тесты доступны; Windows-установщики добавляются отдельным релизом.
+
+| Программа | Что делает |
+|:---|:---|
+| [CSV Contract](apps/csv-contract/) | Сравнить CSV с эталоном и найти пустые или повторные ID. |
+| [Photo Sequence](apps/photo-sequence/) | Найти пропуски в номерах кадров и потерянные пары RAW/JPEG. |
+| [Font Pair Check](apps/font-pair-check/) | Проверить, хватит ли глифов основного и резервного шрифтов. |
+| [Archive Plan](apps/archive-plan/) | Проверить список путей на несовместимость с Windows до распаковки. |
+| [TZ Overlap](apps/tz-overlap/) | Найти общие часы работы команд с заданными UTC-смещениями. |
+| [Receipt Split](apps/receipt-split/) | Разделить чек по весам без потери центов при округлении. |
+| [Print Grid](apps/print-grid/) | Сделать SVG-сетку с заданным шагом и контрольной шкалой для печати. |
+| [Paste Table](apps/paste-table/) | Превратить табличные данные в безопасную Markdown-таблицу. |
+| [Subtitle Shift](apps/subtitle-shift/) | Сдвинуть таймкоды SRT или выровнять по двум точкам. |
+| [Markdown Assets](apps/markdown-assets/) | Найти битые или неверно записанные пути к картинкам в Markdown. |
+
+## Использование
+
+Откройте README выбранной программы. В нём есть точный пример, входные данные и ограничения. Это консольные приложения, не графические панели. Если в программе нужны аргументы, открывайте её из терминала.
+
+Каждый проект собирается и тестируется отдельно. Например:
+
+```powershell
+cargo test --locked --manifest-path apps/csv-contract/Cargo.toml
+cargo run --locked --manifest-path apps/csv-contract/Cargo.toml -- --help
+```
+
+## Как выглядят установщики
+
+![Графика отдельных установщиков](docs/setup-art.jpg)
+
+Показана графика мастеров установки, а не снимок Windows.
+
+## Сборка и проверки
+
+Результаты превью получены на Linux с искусственными входными файлами. Windows x64 исполняемые файлы могут быть собраны кросс-компилятором; это не подтверждает запуск установщика на Windows. Эти утилиты не входят автоматически в опубликованный Orbit Installer 1.0.

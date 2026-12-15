@@ -1,0 +1,50 @@
+name: Windows CLI smoke
+
+on:
+  push:
+    branches: [main]
+    paths: ['apps/**', '.github/workflows/windows-smoke.yml']
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  cli:
+    if: github.repository == 'Qwonto/OrbitTools'
+    runs-on: windows-2025
+    timeout-minutes: 12
+    steps:
+      - name: Fetch exact published source (public, no credentials)
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $PSNativeCommandUseErrorActionPreference = $true
+          git init --quiet .
+          git config core.autocrlf false
+          git fetch --quiet --depth=1 https://github.com/Qwonto/OrbitTools.git "$env:GITHUB_SHA"
+          git checkout --quiet --detach FETCH_HEAD
+          if ((git rev-parse HEAD).Trim() -ne $env:GITHUB_SHA) { throw 'Unexpected source SHA' }
+      - name: Test every standalone Windows app
+        shell: pwsh
+        env:
+          CARGO_TERM_COLOR: never
+          CARGO_INCREMENTAL: 0
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $PSNativeCommandUseErrorActionPreference = $true
+          $apps = @(Get-ChildItem apps -Directory | Where-Object { Test-Path (Join-Path $_.FullName 'Cargo.toml') })
+          if ($apps.Count -lt 10) { throw 'Expected at least ten standalone apps' }
+          $failedApps = @()
+          foreach ($app in $apps) {
+            Write-Host "Testing $($app.Name)"
+            try {
+              $manifest = Join-Path $app.FullName 'Cargo.toml'
+              cargo test --locked --manifest-path $manifest
+              cargo run --quiet --locked --manifest-path $manifest -- --help
+            } catch {
+              $failedApps += $app.Name
+              Write-Warning $_
+            }
+          }
+          Write-Host "Passed $($apps.Count - $failedApps.Count) of $($apps.Count)"
+          if ($failedApps.Count) { throw "Failed: $($failedApps -join ', ')" }

@@ -1,0 +1,4 @@
+Assets/
+Assets/Hero.png
+Assets/Logo.svg
+Copy/brief.txt

@@ -1,0 +1,15 @@
+[package]
+name = "font-pair-check"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.80"
+publish = false
+
+[profile.release]
+opt-level = "s"
+strip = true
+panic = "abort"
+codegen-units = 1
+
+[dependencies]
+ttf-parser = { version = "=0.25.1", default-features = false, features = ["std"] }

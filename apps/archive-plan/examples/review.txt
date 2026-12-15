@@ -1,0 +1,8 @@
+Posters/Hero.png
+posters/HERO.png
+Brief/COM¹.txt
+Brief/final.
+Footage/shot:02.mp4
+cut
+cut/intro.wav
+../outside

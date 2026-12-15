@@ -1,0 +1,14 @@
+[package]
+name = "tz-overlap"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.74"
+description = "Daily common working windows across explicit UTC offsets, including overnight shifts"
+publish = false
+
+[profile.release]
+opt-level = "s"
+lto = true
+strip = true
+codegen-units = 1
+panic = "abort"

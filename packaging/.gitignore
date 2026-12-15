@@ -1,0 +1,10 @@
+/target/
+/payload/
+/dist/
+*.log
+
+__pycache__/
+*.pyc
+*.exe
+*.dll
+*.part

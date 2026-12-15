@@ -1,0 +1,14 @@
+# slug | display title | version | accent RGB | description
+csv-contract	CSV Contract	0.1.0	8fceff	Проверка структуры и данных выгрузки CSV
+photo-sequence	Photo Sequence	0.1.0	f6bb73	Пропуски в сериях и пары RAW / JPEG
+font-pair-check	Font Pair Check	0.1.0	b5a3ff	Проверка шрифтов для макета
+archive-plan	Archive Plan	0.1.0	89e2cc	Имена и конфликты путей до распаковки
+tz-overlap	TZ Overlap	0.1.0	f3a9c5	Рабочие часы разных часовых поясов
+receipt-split	Receipt Split	0.1.0	bbe684	Счёт на компанию с точностью до цента
+print-grid	Print Grid	0.1.0	ffa28a	Печатная разметка SVG в миллиметрах
+paste-table	Paste Table	0.1.0	77d6e8	Из электронной таблицы в Markdown
+subtitle-shift	Subtitle Shift	0.1.0	e8b7fc	Синхронизация дорожки субтитров SRT
+markdown-assets	Markdown Assets	0.1.0	ecd980	Проверка ссылок в документах Markdown
+chapter-clock	Chapter Clock	0.1.0	adacfc	Проверка и разметка глав видео
+cut-list	Cut List	0.1.0	e8c18c	Раскрой реек с учётом ширины пропила
+manifest-diff	Manifest Diff	0.1.0	80d4bc	Сравнение двух списков SHA-256

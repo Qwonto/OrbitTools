@@ -1,0 +1,9 @@
+**/target/
+/private/
+/release-ops/
+/packaging/dist/
+/packaging/payloads/
+/packaging/generated/
+*.exe
+*.zip
+.DS_Store

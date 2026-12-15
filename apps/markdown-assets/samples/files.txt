@@ -1,0 +1,4 @@
+guide.md
+media/parts.svg
+media/preview.png
+media/full-view.jpg

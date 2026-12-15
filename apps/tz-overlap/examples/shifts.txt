@@ -1,0 +1,4 @@
+# local recurring working hours
+North +02:00 09:00-13:00,14:00-18:00
+West -05:00 08:00-17:00
+East +05:30 16:00-21:00

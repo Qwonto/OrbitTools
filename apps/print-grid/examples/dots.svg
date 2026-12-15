@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="297mm" height="210mm" viewBox="0 0 297 210" lang="en">
+<title>Design notes / A4 / 5 mm</title>
+<desc>Grid with independently compensated 100 mm X and Y rulers. Print at actual size.</desc>
+<rect width="297" height="210" fill="#ffffff"/>
+<g fill="#672e62" font-family="Arial, Helvetica, sans-serif">
+<rect x="12" y="12" width="5.8" height="2.6" rx="0.55"/>
+<text x="20.00000" y="14.35000" font-size="2.7" letter-spacing="0.55" font-weight="bold">ORBIT / PRINT GRID</text>
+<text x="12" y="21.40000" font-size="4.65" font-weight="bold">Design notes</text>
+<g text-anchor="end">
+<text x="285.00000" y="14.35000" font-size="2.7" letter-spacing="0.5">A4 / DOTS</text>
+<text x="285.00000" y="21.40000" font-size="3.15" font-weight="bold">5 mm  ·  52 × 30 cells</text>
+</g>
+<path d="M12 24.00000H285.00000" stroke="#b186af" stroke-width="0.22"/>
+<g stroke="#672e62" stroke-width="0.22" fill="none">
+<path id="x-100mm" d="M24.00000 33.50000h100.00000"/>
+<path id="y-100mm" d="M20.50000 37.00000v100.00000"/>
+<path d="M24.00000 31.85000v3.30000M18.85000 37.00000h3.30000M34.00000 32.85000v1.30000M19.85000 47.00000h1.30000M44.00000 32.85000v1.30000M19.85000 57.00000h1.30000M54.00000 32.85000v1.30000M19.85000 67.00000h1.30000M64.00000 32.85000v1.30000M19.85000 77.00000h1.30000M74.00000 32.30000v2.40000M19.30000 87.00000h2.40000M84.00000 32.85000v1.30000M19.85000 97.00000h1.30000M94.00000 32.85000v1.30000M19.85000 107.00000h1.30000M104.00000 32.85000v1.30000M19.85000 117.00000h1.30000M114.00000 32.85000v1.30000M19.85000 127.00000h1.30000M124.00000 31.85000v3.30000M18.85000 137.00000h3.30000"/>
+</g>
+<g text-anchor="middle" font-size="2.8" letter-spacing="0.32">
+<text x="74.00000" y="30.50000">X · 100 mm</text>
+<text transform="translate(17.50000 87.00000) rotate(-90)">Y · 100 mm</text>
+</g>
+<defs><pattern id="point" patternUnits="userSpaceOnUse" x="21.50000" y="34.50000" width="5.00000" height="5.00000"><circle cx="2.50000" cy="2.50000" r="0.19" fill="#b186af"/></pattern></defs>
+<rect x="23.64000" y="36.64000" width="260.72000" height="150.72000" fill="url(#point)"/>
+<defs><pattern id="origin" patternUnits="userSpaceOnUse" x="11.50000" y="24.50000" width="25.00000" height="25.00000"><circle cx="12.50000" cy="12.50000" r="0.31" fill="#672e62"/></pattern></defs>
+<rect x="23.64000" y="36.64000" width="260.72000" height="150.72000" fill="url(#origin)"/>
+<g font-size="2.7">
+<text x="12" y="197.30000" font-weight="bold" letter-spacing="0.24">PRINT 100% / NO FIT</text>
+<text x="285.00000" y="197.30000" text-anchor="end">Every 5  ·  X ×1.0000  ·  Y ×1.0000</text>
+</g>
+</g>
+</svg>
